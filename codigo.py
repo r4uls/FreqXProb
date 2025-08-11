@@ -6,7 +6,7 @@ np.random.seed(1678)
 options = np.array([1, 2, 3, 4, 5, 6])
 
 #a medida em que é aumentado, converge para uma probabilidade.
-n=10
+n=50
 
 values=[]  
 index=[]
